@@ -1,0 +1,21 @@
+application_id,applicant_name,age,gender,marital_status,dependents,education,self_employed,employment_years,annual_income,coapplicant_income,loan_amount,loan_term_months,credit_score,credit_history,property_area,loan_purpose,loan_status
+APP-2026-001,James Mitchell,34,Male,Married,2,Graduate,No,8,72000,45000,185000,360,742,1,Urban,Home,Approved
+APP-2026-002,Sarah Chen,29,Female,Single,0,Graduate,No,5,58000,0,42000,60,698,1,Urban,Personal,Approved
+APP-2026-003,Robert Williams,45,Male,Married,3,Not Graduate,Yes,18,95000,32000,240000,240,655,1,Semiurban,Business,Approved
+APP-2026-004,Emily Rodriguez,31,Female,Married,1,Graduate,No,6,64000,28000,95000,120,710,1,Urban,Education,Approved
+APP-2026-005,Michael Thompson,52,Male,Married,2,Graduate,No,22,112000,0,310000,360,768,1,Urban,Home,Approved
+APP-2026-006,Lisa Anderson,27,Female,Single,0,Graduate,No,3,48000,0,35000,48,682,0,Urban,Personal,Rejected
+APP-2026-007,David Martinez,38,Male,Married,2,Graduate,No,12,88000,52000,165000,180,728,1,Semiurban,Home,Approved
+APP-2026-008,Jennifer Lee,41,Female,Married,1,Graduate,Yes,15,102000,0,195000,120,701,1,Urban,Business,Approved
+APP-2026-009,Christopher Brown,33,Male,Single,0,Not Graduate,No,7,52000,0,78000,84,645,0,Rural,Vehicle,Rejected
+APP-2026-010,Amanda Wilson,36,Female,Married,2,Graduate,No,10,76000,38000,142000,240,715,1,Semiurban,Home,Approved
+APP-2026-011,Daniel Garcia,48,Male,Married,3,Graduate,Yes,20,125000,45000,275000,300,752,1,Urban,Home,Approved
+APP-2026-012,Ashley Taylor,26,Female,Single,0,Graduate,No,2,41000,0,28000,36,628,0,Urban,Personal,Rejected
+APP-2026-013,Kevin Johnson,42,Male,Married,2,Graduate,No,16,98000,0,88000,60,735,1,Urban,Debt Consolidation,Approved
+APP-2026-014,Michelle Davis,30,Female,Married,1,Graduate,No,4,55000,42000,115000,180,692,1,Semiurban,Home,Approved
+APP-2026-015,Brian Miller,55,Male,Married,0,Graduate,No,28,135000,0,420000,360,781,1,Urban,Home,Approved
+APP-2026-016,Nicole White,28,Female,Single,0,Not Graduate,No,4,46000,0,52000,72,638,0,Rural,Personal,Rejected
+APP-2026-017,Steven Harris,39,Male,Married,2,Graduate,Yes,14,89000,25000,210000,240,718,1,Semiurban,Business,Approved
+APP-2026-018,Rachel Clark,35,Female,Married,1,Graduate,No,9,71000,55000,158000,360,724,1,Urban,Home,Approved
+APP-2026-019,Thomas Lewis,44,Male,Divorced,1,Graduate,No,19,92000,0,135000,120,668,0,Urban,Personal,Rejected
+APP-2026-020,Jessica Walker,32,Female,Married,2,Graduate,No,7,67000,31000,172000,240,706,1,Semiurban,Home,Approved
