@@ -19,7 +19,7 @@ logger = logging.getLogger(__name__)
 
 # Resolve paths relative to the project root so the script works from any cwd.
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
-DATA_FILE = PROJECT_ROOT / "data" / "loan_data.csv"
+DATA_FILE = Path(__file__).parent.parent / "data" / "loan_data_large.csv"
 
 
 def extract_loan_data(file_path: Path) -> pd.DataFrame:
